@@ -22,7 +22,7 @@ padding: 10em
 
 This collection features items from the Library of North Carolina's [Digital Collections](https://digital.ncdcr.gov/) and online resources [NCpedia](https://www.ncpedia.org/) and [ANCHOR](https://www.ncanchor.org/) focusing on the American Revolution. Included in these items are biographies, first-hand accounts, journals from provincial congresses, and articles on battles that took place in North Carolina. While this collection does provide resources to connect to America 250 information and events, the primary focus is historical information about the American Revolution related to North Carolina places and people.
 
-{% include feature/card.html header="America 250 Event Calendar" objectid="/objects/NC_AmRev_103.jpg" text="View the Calendar" centered="true" caption=false width="50" link="https://events.dncr.nc.gov/A250NC" %}
+{% include feature/card.html header="America 250 Event Calendar" heading_level="h3" alt="" objectid="/objects/NC_AmRev_103.jpg" text="View the Calendar" centered="true" caption=false width="50" link="https://events.dncr.nc.gov/A250NC" %}
 
 ## About America250
 
